@@ -140,4 +140,4 @@ frontend, and validates the Tauri permission manifest and native shell.
 
 ## License
 
-Copyright 2026 Adrian Valentim. Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE): you may use, modify and share the code for any noncommercial purpose. Commercial use needs my written approval, so please get in touch first ([github.com/adrianvalentim](https://github.com/adrianvalentim)).
+Copyright 2026 Adrian Valentim. Licensed under the [GNU Affero General Public License v3.0](LICENSE): you are free to use, study, modify and share it, and any version you distribute or run as a service must be shared under the same license. If you want to use it on other terms, such as in a closed-source or commercial product, get in touch about a commercial license ([github.com/adrianvalentim](https://github.com/adrianvalentim)).

@@ -137,3 +137,7 @@ pnpm -C App check
 
 The check runs the backend tests against the synthetic workspace, builds the
 frontend, and validates the Tauri permission manifest and native shell.
+
+## License
+
+Copyright 2026 Adrian Valentim. Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE): you may use, modify and share the code for any noncommercial purpose. Commercial use needs my written approval, so please get in touch first ([github.com/adrianvalentim](https://github.com/adrianvalentim)).
